@@ -1,0 +1,95 @@
+HTML AND CSS RESEARCH NOTES
+
+======================================================================
+PART 1: HTML
+
+1. In your own words, what kind of things can HTML put on a web page?
+
+ANSWER: HTML can put title, headings, paragraphs, links, img, etc...
+
+======================================================================
+
+2. What does HTML stand for?
+
+ANSWER: Hyper Text Markup language
+
+======================================================================
+
+3. Look up one HTML tag. Examples: h1, p, a, img.
+
+Which tag did you choose?
+
+ANSWER: img
+
+What does that tag do?
+
+ANSWER: to insert images in the web page
+
+======================================================================
+
+4. In the HTML below, how many tags are there?
+
+<p>Hello world!</p>
+
+ANSWER: two tags (paragraph opening and closing)
+
+======================================================================
+
+5.  In the HTML below, which parts are the tags, and which part is the content?
+
+
+<h1>Welcome to my website</h1>
+
+ANSWER: the tags ( <h1></h1>) 
+the content "Welcome to my website"
+
+======================================================================
+
+6. How does a closing tag differ from an opening tag?
+
+ANSWER:the closing tage has "/" in it 
+
+======================================================================
+
+7. What is the difference between a tag and an element
+
+ANSWER: the element is defined by a start tag, content inside and an end tage. 
+the tags are only the opning and closing 
+
+======================================================================
+
+PART 2: CSS
+
+8. In your own words, what is the main job of CSS?
+
+ANSWER: for styling the web page
+
+======================================================================
+
+9. What does CSS stand for?
+
+
+ANSWER: cascading style sheet
+
+======================================================================
+
+10. A developer can put CSS in a separate CSS file.  Why might this be helpful when building a website?
+
+ANSWER: so thy can chang the look of the web page by only changing one file
+
+======================================================================
+
+PART 3: JAVASCRIPT CONNECTION
+
+11. In your own words, what can JavaScript do?
+
+ANSWER: the JavaScript can calculat, manipolate and chang or update both HTML and CSS and make them interactive.
+
+======================================================================
+
+12. Are JavaScript and Java the same language?
+
+ANSWER: no thy are differnt 
+
+======================================================================
+
